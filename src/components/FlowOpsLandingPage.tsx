@@ -12,6 +12,7 @@ import {
   UsersIcon,
 } from "@heroicons/react/24/outline";
 import { useEffect, useMemo, useRef, useState } from "react";
+import type { ComponentType, SVGProps } from "react";
 import { MacroModuleId, getMacroModules } from "../content/modules";
 import { getModulesData } from "../content/modulesData";
 import { Language, translations } from "../content/translations";
@@ -25,7 +26,7 @@ import LightboxImage from "./LightboxImage";
 
 const NAV_ITEMS = ["features", "modules", "forWho", "implementation", "pricing", "faq"] as const;
 
-const MODULE_ICONS: Record<string, (props: React.SVGProps<SVGSVGElement>) => JSX.Element> = {
+const MODULE_ICONS: Record<string, ComponentType<SVGProps<SVGSVGElement>>> = {
   finance: BanknotesIcon,
   hrm: UsersIcon,
   tms: TruckIcon,
@@ -785,7 +786,7 @@ function ImplementationStepsSection({ language }: { language: Language }) {
                           <span className="ml-1 inline-block h-3 w-0.5 animate-pulse bg-slate-400 align-middle" />
                         )}
                       </p>
-                      <div className={`mt-2 h-1.5 w-16 rounded-full ${step.colorClass}`} />
+                      <div className={`mt-2 h-1.5 w-16 rounded-full ${IMPLEMENTATION_STEP_COLORS[index]}`} />
                       <p className="mt-3">{step.body}</p>
                     </div>
                   </div>
@@ -875,7 +876,7 @@ function PricingSection({ language }: { language: Language }) {
             className="rounded-3xl bg-gradient-to-br from-[#10b981] to-[#059669] p-6 text-white shadow-2xl"
           >
             <p className="text-sm uppercase tracking-wide text-white/80">{t.ctaEyebrow}</p>
-            <h3 className="mt-2 text-2xl font-bold">{t.ctaHeading ?? t.cta}</h3>
+            <h3 className="mt-2 text-2xl font-bold">{t.ctaHeading}</h3>
             <p className="mt-2 text-white/80">{t.sub}</p>
             <div className="mt-6 flex flex-wrap gap-3">
               <DemoRequestModal
@@ -1218,21 +1219,22 @@ export default function FlowOpsLandingPage() {
                 {privacy.sections.map((section) => (
                   <section key={section.title} className="space-y-3">
                     <h2 className="text-lg font-semibold">{section.title}</h2>
-                    {section.paragraphs?.map((paragraph) => (
+                    {section.paragraphs?.map((paragraph: string) => (
                       <p key={paragraph}>{paragraph}</p>
                     ))}
-                    {section.list && (
+                    {"list" in section && section.list && (
                       <ul className="space-y-2 pl-5">
-                        {section.list.map((item) => (
+                        {section.list.map((item: string) => (
                           <li key={item} className="list-disc">
                             {item}
                           </li>
                         ))}
                       </ul>
                     )}
-                    {section.tail?.map((paragraph) => (
+                    {"tail" in section &&
+                      section.tail?.map((paragraph: string) => (
                       <p key={paragraph}>{paragraph}</p>
-                    ))}
+                      ))}
                   </section>
                 ))}
               </div>

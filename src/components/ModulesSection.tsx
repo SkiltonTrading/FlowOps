@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import type { ComponentType, SVGProps } from "react";
 import {
   BanknotesIcon,
   ChevronRightIcon,
@@ -17,7 +18,7 @@ function classNames(...values: Array<string | false | null | undefined>) {
   return values.filter(Boolean).join(" ");
 }
 
-const ICONS: Record<string, (props: React.SVGProps<SVGSVGElement>) => JSX.Element> = {
+const ICONS: Record<string, ComponentType<SVGProps<SVGSVGElement>>> = {
   finance: BanknotesIcon,
   hrm: UsersIcon,
   tms: TruckIcon,
@@ -88,9 +89,10 @@ export default function ModulesSection({ language, title, subtitle }: ModulesSec
   useEffect(() => {
     if (typeof window === "undefined") return;
     if (window.innerWidth >= 640) return;
-    if (!buttonRowRef.current) return;
+    const buttonRowEl = buttonRowRef.current;
+    if (!buttonRowEl) return;
     window.requestAnimationFrame(() => {
-      const rect = buttonRowRef.current.getBoundingClientRect();
+      const rect = buttonRowEl.getBoundingClientRect();
       if (!rect) return;
       const target = window.scrollY + rect.top - 120;
       window.scrollTo({ top: Math.max(target, 0), behavior: "smooth" });

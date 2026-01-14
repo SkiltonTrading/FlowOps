@@ -9,11 +9,13 @@ type DemoRequestModalProps = {
   triggerClassName: string;
 };
 
+type OrgSize = DemoCopy["orgSizes"][number];
+
 type FormState = {
   name: string;
   email: string;
   company: string;
-  orgSize: string;
+  orgSize: "" | OrgSize;
   modules: string[];
   message: string;
 };
@@ -263,7 +265,9 @@ export default function DemoRequestModal({
                       {demo.fields.orgSize}
                       <select
                         value={form.orgSize}
-                        onChange={(event) => setForm({ ...form, orgSize: event.target.value })}
+                        onChange={(event) =>
+                          setForm({ ...form, orgSize: event.target.value as FormState["orgSize"] })
+                        }
                         className={[
                           "w-full rounded-xl border bg-white px-3 py-2 text-base font-normal text-slate-900 sm:text-sm",
                           errors.orgSize ? "border-red-500 ring-1 ring-red-200" : "border-[var(--color-border)]",

@@ -233,9 +233,10 @@ export default function AssistantsSection({ language }: AssistantsSectionProps) 
   useEffect(() => {
     if (typeof window === "undefined") return;
     if (window.innerWidth >= 640) return;
-    if (!detailRef.current) return;
+    const detailEl = detailRef.current;
+    if (!detailEl) return;
     window.requestAnimationFrame(() => {
-      const rect = detailRef.current.getBoundingClientRect();
+      const rect = detailEl.getBoundingClientRect();
       if (!rect) return;
       const header = document.querySelector("header");
       const headerOffset = header instanceof HTMLElement ? header.offsetHeight : 0;

@@ -1,4 +1,4 @@
-import type { SVGProps } from "react";
+import type { ComponentType, SVGProps } from "react";
 import type { Language } from "./translations";
 import {
   BanknotesIcon,
@@ -28,7 +28,7 @@ export type MacroModule = {
   id: MacroModuleId;
   label: string;
   category: string;
-  icon: (props: SVGProps<SVGSVGElement>) => JSX.Element;
+  icon: ComponentType<SVGProps<SVGSVGElement>>;
   color: string;
   description: string;
   submodules: Submodule[];

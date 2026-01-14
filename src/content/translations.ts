@@ -89,6 +89,15 @@ export const translations = {
         },
       ],
     },
+    why: {
+      title: "Waarom FlowOps werkt",
+      bullets: [
+        "Een bron van waarheid voor finance, operations en people.",
+        "Real-time dashboards in plaats van rapportages achteraf.",
+        "Modulair opgebouwd en uitbreidbaar zonder migraties.",
+        "AI-assistenten die meedraaien in je workflows.",
+      ],
+    },
     forWho: {
       title: "Voor bedrijven die controle willen, niet meer software.",
       intro:
@@ -214,228 +223,6 @@ export const translations = {
           a: "Ja, we ondersteunen APIs en standaard integraties (bank, payroll, e-commerce, BI).",
         },
       ],
-    },
-    accountants: {
-      heroTitleLines: ["FlowOps for accounting-", "firms"],
-      heroImageAlt: "FlowOps for accounting firms dashboard",
-      heroBody:
-        "FlowOps helps accounting firms manage multiple administrations in a structured, controllable way. Client administrations, deadlines, and quality requirements come together in one central environment so teams stay in control, prevent errors, and comply with regulations without scattered tools or manual work.",
-      ctaPrimary: "Book a demo",
-      ctaSecondary: "All modules",
-      whyTitle: "Why accounting firms choose FlowOps",
-      cards: [
-        {
-          title: "Administrations centrally managed",
-          body:
-            "Manage all client administrations in one overview. Switch quickly between dossiers, keep a consistent setup, and always see the current status per administration.",
-        },
-        {
-          title: "Deadlines under control",
-          body:
-            "Never miss filings, reports, or year-end closings. FlowOps tracks deadlines per client and process with clear signaling and follow-up for the whole team.",
-        },
-        {
-          title: "Support for COS 4410",
-          body:
-            "Quality standards are structurally embedded in the workflow. FlowOps supports COS 4410 processes with fixed structures, documentation, and control points - traceable and consistent.",
-        },
-        {
-          title: "Smart AI support",
-          body:
-            "FlowOps uses AI to reduce admin work. From spotting deviations and incomplete files to smart suggestions and risk insights, so accountants can focus on content and advice.",
-        },
-      ],
-      modulesTitle: "FlowOps is available for all your clients.",
-      modulesSubtitle: "Below is an overview of all modules available within the FlowOps platform.",
-    },
-    modulePage: {
-      heroCtaPrimary: "Book a demo",
-      heroCtaSecondary: "All modules",
-      submodulesTitle: "Parts within this module",
-      submodulesIntro:
-        "An overview of all functionalities that make up this module. Click through to see what each part does and how it is used in practice.",
-      submodulesLabel: "Submodules",
-      submoduleFallback: "More information about this submodule soon.",
-      pricingTitle: "Get started with this module",
-      pricingIntro:
-        "This module is flexible and easy to expand. You only pay for what you use - no fixed bundles or complex implementations.",
-      pricingLineTemplate:
-        "You use the {module} module based on the number of users and the parts relevant to your organization.",
-      pricingExtra: "You can expand at any time without migrations or restructuring your financial setup.",
-      pricingCardEyebrow: "Get started",
-      pricingCardTitle: "Request a price estimate",
-      pricingCardBody: "A clear proposal within 24 hours based on your situation.",
-      pricingCardCtaPrimary: "Book a demo",
-      pricingCardCtaSecondary: "All modules",
-    },
-    demoModal: {
-      closeLabel: "Close modal",
-      successTitle: "Request received",
-      successBody: "Thanks! We will contact you within 1 business day.",
-      successCta: "Close",
-      title: "Book a FlowOps demo",
-      intro: "In a short demo we show how FlowOps brings structure and insight to your processes.",
-      error: "Something went wrong. Try again or email us.",
-      fields: {
-        name: "Name",
-        email: "Email",
-        company: "Company",
-        orgSize: "Organization size",
-        orgSizePlaceholder: "Select",
-        orgSizeSuffix: "employees",
-        modules: "Modules (optional)",
-        message: "What are you currently struggling with (optional)",
-        messagePlaceholder: "E.g. scattered systems, lack of insight, too much manual work...",
-      },
-      note:
-        "After your request we will contact you to tailor the demo to your situation. No commitments. Response within 1 business day.",
-      submit: "Request demo",
-      submitLoading: "Sending...",
-      cancel: "Cancel",
-      orgSizes: ["1-10", "11-50", "51-200", "200+"],
-      moduleOptions: ["Finance", "Warehouse", "Transport", "HR", "Safety", "Projects", "Other / not sure yet"],
-      validation: {
-        nameTooShort: "Minimum 2 characters.",
-        emailRequired: "Email is required.",
-        emailInvalid: "Enter a valid email.",
-        companyTooShort: "Minimum 2 characters.",
-        orgSizeRequired: "Choose an option.",
-        messageTooLong: "Maximum 500 characters.",
-      },
-    },
-    privacy: {
-      title: "Privacy Policy",
-      intro: [
-        "FlowOps values the protection of personal data. This privacy policy explains which data we process, why we do so, and how we handle it.",
-        "This privacy policy applies to the FlowOps website, platform, and all related services.",
-      ],
-      sections: [
-        {
-          title: "1. Introduction",
-          paragraphs: [
-            "FlowOps values the protection of personal data. This privacy policy explains which data we process, why we do so, and how we handle it.",
-            "This privacy policy applies to the FlowOps website, platform, and all related services.",
-          ],
-        },
-        {
-          title: "2. Who is responsible",
-          paragraphs: [
-            "SafeOps B.V.",
-            "Registered office: The Netherlands",
-            "FlowOps is the data controller under the GDPR.",
-          ],
-        },
-        {
-          title: "3. Which personal data we process",
-          paragraphs: [
-            "We only process personal data necessary for delivering and improving our services. This can include:",
-          ],
-          list: [
-            "Name and contact details (such as email address and phone number)",
-            "Company details",
-            "User data (such as login and account information)",
-            "Communication data (for example via contact forms or email)",
-            "Technical data (such as IP address, browser, and device data)",
-            "Platform usage data",
-          ],
-          tail: [
-            "FlowOps does not process special or sensitive personal data unless it is necessary for the service and explicitly agreed.",
-          ],
-        },
-        {
-          title: "4. Why we use personal data",
-          paragraphs: ["We process personal data for the following purposes:"],
-          list: [
-            "Delivering and managing the FlowOps platform",
-            "Creating and managing user accounts",
-            "Executing agreements",
-            "Answering questions and support requests",
-            "Improving and securing our services",
-            "Complying with legal obligations",
-          ],
-          tail: ["We do not use personal data for purposes other than those described above."],
-        },
-        {
-          title: "5. Legal basis for processing",
-          paragraphs: ["Personal data is processed on one or more of the following legal bases:"],
-          list: ["Performance of a contract", "Legal obligation", "Legitimate interest", "Consent (if applicable)"],
-        },
-        {
-          title: "6. Sharing personal data with third parties",
-          paragraphs: [
-            "FlowOps only shares personal data with third parties when necessary to perform our services or comply with legal obligations.",
-            "With parties that process personal data on our behalf (such as hosting or IT providers) we sign data processing agreements to ensure appropriate security and confidentiality.",
-            "We never sell personal data to third parties.",
-          ],
-        },
-        {
-          title: "7. Data security",
-          paragraphs: [
-            "FlowOps takes appropriate technical and organizational measures to protect personal data against loss, misuse, unauthorized access, and unwanted disclosure.",
-            "Examples include:",
-          ],
-          list: [
-            "Secure connections (SSL/TLS)",
-            "Access and authorization management",
-            "Logging and monitoring",
-            "Regular updates and security measures",
-          ],
-        },
-        {
-          title: "8. Retention periods",
-          paragraphs: [
-            "Personal data is not kept longer than necessary for the purpose for which it was collected, unless a longer retention period is legally required.",
-          ],
-        },
-        {
-          title: "9. Cookies and similar technologies",
-          paragraphs: [
-            "FlowOps uses functional and analytical cookies to make the website and platform work properly and improve them.",
-            "We do not use tracking cookies without consent.",
-            "For more information, see our cookie statement.",
-          ],
-        },
-        {
-          title: "10. Rights of data subjects",
-          paragraphs: ["You have the right to:"],
-          list: [
-            "Access your personal data",
-            "Correct or delete your personal data",
-            "Restrict processing",
-            "Object to processing",
-            "Data portability",
-            "Withdraw previously given consent",
-          ],
-          tail: ["Requests can be submitted using the contact details at the end of this privacy policy."],
-        },
-        {
-          title: "11. Complaints",
-          paragraphs: [
-            "If you have a complaint about the processing of personal data, you can contact us. You also have the right to file a complaint with the relevant data protection authority.",
-          ],
-        },
-        {
-          title: "12. Changes",
-          paragraphs: [
-            "FlowOps reserves the right to change this privacy policy. The most current version is always available on our website.",
-          ],
-        },
-        {
-          title: "13. Contact",
-          paragraphs: [
-            "For questions about this privacy policy or the processing of personal data you can contact us via:",
-            "Email: info@safeops.nl",
-            "Website: flowops.nl",
-          ],
-        },
-      ],
-    },
-    footer: {
-      tagline: "Trusted data. Better decisions.",
-      contact: "Contact",
-      links: ["Privacy", "Terms", "Support", "Documentation"],
-      cta: "Book a demo",
-      copyright: "© {year} FlowOps. All rights reserved.",
     },
     accountants: {
       heroTitleLines: ["FlowOps voor accountants-", "kantoren"],
@@ -755,6 +542,15 @@ export const translations = {
           body:
             "HRM, contracts, leave, payroll and capacity in one overview. Always know availability and costs of your team.",
         },
+      ],
+    },
+    why: {
+      title: "Why FlowOps works",
+      bullets: [
+        "One source of truth across finance, operations, and people.",
+        "Real-time dashboards instead of after-the-fact reporting.",
+        "Modular by design, expand without migrations.",
+        "AI assistants embedded in the workflows.",
       ],
     },
     forWho: {

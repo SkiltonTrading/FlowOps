@@ -2,11 +2,11 @@ import { useEffect, useRef, useState } from "react";
 
 type RevealProps = {
   children: React.ReactNode;
-  className: string;
-  delayMs: number;
+  className?: string;
+  delayMs?: number;
 };
 
-export default function Reveal({ children, className, delayMs = 0 }: RevealProps) {
+export default function Reveal({ children, className = "", delayMs = 0 }: RevealProps) {
   const ref = useRef<HTMLDivElement | null>(null);
   const [isVisible, setIsVisible] = useState(false);
   const [reducedMotion, setReducedMotion] = useState(false);
@@ -43,11 +43,11 @@ export default function Reveal({ children, className, delayMs = 0 }: RevealProps
   return (
     <div
       ref={ref}
-        className={[
-          "transition-all duration-500 ease-out will-change-transform",
-          isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6",
-          className,
-        ]
+      className={[
+        "transition-all duration-500 ease-out will-change-transform",
+        isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6",
+        className,
+      ]
         .filter(Boolean)
         .join(" ")}
       style={{ transitionDelay: `${delayMs}ms` }}
